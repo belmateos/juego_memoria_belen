@@ -133,8 +133,8 @@ elif st.session_state.paso == 'resultados':
     
     with st.expander("Explicación teórica para la profesora"):
         st.markdown("""
-        Este experimento analiza la **memoria de reconocimiento**. Al presentar las palabras en tandas, se facilita la formación de 'chunks' o agrupaciones. 
-        Sin embargo, la inclusión de distractores con alta carga semántica (como 'hipocampo' o 'cuaderno') pone a prueba la precisión de la huella de memoria, 
+        Este experimento analiza la **memoria de reconocimiento**. Al presentar las palabras en tandas, se facilita la formación de agrupaciones. 
+        Sin embargo, la inclusión de palabras distractoras con alta carga semántica (como 'hipocampo' o 'cuaderno') pone a prueba la precisión de la huella de memoria, 
         evaluando si el sujeto realmente reconoce el estímulo o simplemente responde por familiaridad.
         """)
         
